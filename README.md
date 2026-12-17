@@ -1,5 +1,7 @@
 # Abhimanyu Singh · Research and data analysis
 
+[Live portfolio](https://inkandinsight0045-crypto.github.io/abhimanyu-singh-portfolio/) · [![Portfolio checks](https://github.com/inkandinsight0045-crypto/abhimanyu-singh-portfolio/actions/workflows/site.yml/badge.svg?branch=main)](https://github.com/inkandinsight0045-crypto/abhimanyu-singh-portfolio/actions/workflows/site.yml)
+
 **17 December 2026 · TISS Mumbai**
 
 Open [the homepage](site/index.html) or [the eight-page portfolio](site/Abhimanyu_Singh_Research_Portfolio.pdf). The [one-page CV](site/Abhimanyu_Singh_CV.pdf) is also the last page of the portfolio. The public site needs no build system, framework, account, external fonts or analytics. Only the contents of `site/` are intended for static hosting.
@@ -79,11 +81,9 @@ The specific assertions protect this edition. If a later source changes a result
 
 ## Publication on GitHub Pages
 
-1. Use an HTTPS origin that you control, preferably the www subdomain. Save it in `domain.txt` beside this README, without brackets or a trailing slash. Run `python scripts/build.py` followed by `python tests.py`. Without a configured origin, internal links work locally. The sitemap contains [MY DOMAIN], the site omits canonicals and the social image path stays relative.
-2. Keep source on the main branch. Put the **contents** of `site/` at the root of a publishing branch, such as `gh-pages`. In Settings → Pages, choose **Deploy from a branch**, select that branch and **/(root)**, then save. A second copy of the source is unnecessary on the publishing branch.
-3. Verify domain ownership in GitHub, set the www name in Pages settings, then create a www CNAME at your DNS provider pointing to the account’s default GitHub Pages host, without a repository path. Preserve GitHub’s CNAME file on subsequent releases. Once validation succeeds, enforce HTTPS and check the public preview, downloads, sitemap and mobile scores.
+In Settings → Pages, set the source to **GitHub Actions**. A push to `main` runs the checks and publishes only `site/`. Pull requests and manual runs check the build without deploying.
 
-[GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) · [Custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+To change the address, edit `domain.txt`. Use the full HTTPS base URL without a trailing slash. Run `python scripts/build.py`, `python scripts/check_results.py` and `python tests.py`. Review `git diff site/`, commit the configuration and rebuilt files, then push to `main`. Check the deployment under Actions.
 
 ## Verification in this edition
 

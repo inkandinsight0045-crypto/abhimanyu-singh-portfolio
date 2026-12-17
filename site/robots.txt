@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://inkandinsight0045-crypto.github.io/abhimanyu-singh-portfolio/sitemap.xml
