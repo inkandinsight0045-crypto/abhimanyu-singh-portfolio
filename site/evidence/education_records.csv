@@ -1,0 +1,13 @@
+Learner ID,Centre,Scheduled sessions,Attended sessions,Follow-up complete
+L01,Centre A,8,8,N/A
+L02,Centre A,8,7,N/A
+L03,Centre A,8,6,N/A
+L04,Centre A,8,5,Yes
+L05,Centre A,8,4,No
+L06,Centre A,8,8,N/A
+L07,Centre B,8,7,N/A
+L08,Centre B,8,6,N/A
+L09,Centre B,8,5,Yes
+L10,Centre B,8,4,Yes
+L11,Centre B,8,7,N/A
+L12,Centre B,8,8,N/A
